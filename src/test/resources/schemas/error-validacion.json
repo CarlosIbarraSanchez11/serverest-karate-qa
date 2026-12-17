@@ -1,0 +1,6 @@
+{
+  "nome": "##regex ^nome .+",
+  "email": "##regex ^email .+",
+  "password": "##regex ^password .+",
+  "administrador": "##regex ^administrador .+"
+}
